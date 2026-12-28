@@ -71,7 +71,11 @@ Every chapter file has YAML frontmatter with `title`, `book`, `author`, `chapter
 | `pdfs/intelligent-life-in-the-universe.pdf` | 35 | 474 |
 | `pdfs/essays.pdf` | 6 | 74 |
 
-Each PDF has a table of contents with page numbers, chapter bookmarks, and an original cover with a book-specific color theme and cosmic line-art motif (AVA-inspired: gradients, stars, horizon glow). The covers are new artwork, not the original publisher covers.
+Each PDF has a table of contents with page numbers, chapter bookmarks, and an original cover with a book-specific color theme and cosmic line-art motif (AVA-inspired: gradients, stars, horizon glow). The covers are new artwork, not the original publisher covers; their palettes are inspired by the original editions (copper flame on black for *The Demon-Haunted World*, orange star cluster on black for *Cosmos*, rust planet and a pale dot for *Pale Blue Dot*, parchment and sage for *Shadows of Forgotten Ancestors*, and so on).
+
+### `covers/` — cover artwork
+
+The twelve cover plates used in the PDFs are also included as JPG images (`covers/<book-slug>.jpg`), one per book plus `covers/essays.jpg`. Each was generated procedurally for this repository; no original publisher artwork is copied.
 
 ## Quality notes
 
