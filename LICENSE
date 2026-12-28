@@ -1,0 +1,64 @@
+LICENSE — STUDY AND RESEARCH ONLY (NO COMMERCIAL USE)
+
+This repository ("Carl Sagan Reader") is a non-commercial study and research
+archive. It is not an open-source license and it grants no rights over the
+underlying works.
+
+1. SOURCE WORKS AND COPYRIGHT
+
+The books, essays, articles and papers collected here were written by Carl
+Sagan, alone or with co-authors, and were published by their respective
+publishers. Copyright in those works belongs to Carl Sagan's estate, his
+co-authors, the publishers, and other rights holders. The works are not in
+the public domain.
+
+All source PDFs were obtained from the public GitHub repository
+https://github.com/manjunath5496/Carl-Sagan-Books (created by manjunath5496),
+except the Cosmos text, which was extracted from a publicly posted PDF
+(cosmos-carl-sagan-1.pdf, hosted at uybangiaoduchdgm.net). This repository
+does not claim authorship of, or ownership over, any of the underlying texts.
+
+2. WHAT THIS REPOSITORY ADDS
+
+The maintainers of this repository only performed editorial and formatting
+work: splitting PDFs into chapter files, cleaning running headers and most
+OCR noise, converting to Markdown, and producing compact reading PDFs with
+new covers and layouts. No license is granted over the editorial layer that
+could conflict with the rights of the original copyright holders.
+
+3. PERMITTED USE
+
+You may read, download and keep personal copies of the files in this
+repository for personal study, research, criticism, commentary and teaching
+preparation, provided that:
+
+  a. use is strictly non-commercial;
+  b. this notice and the attribution to the source repository are kept;
+  c. you do not present the texts as your own work or as free-licensed
+     material.
+
+4. PROHIBITED USE
+
+Without prior written permission from the relevant rights holders, you may
+not:
+
+  a. sell, license, monetize, or otherwise use the contents commercially;
+  b. republish, mirror or redistribute the texts as a free or licensed
+     edition, or package them into a commercial product;
+  c. provide the files as the primary content of a public re-upload or
+     database that ignores this notice.
+
+5. NO WARRANTY
+
+The files are provided "as is", without warranty of any kind. OCR and
+formatting errors are possible. Verify against the original publications
+before citing.
+
+6. TAKEDOWN AND CONTACT
+
+Rights holders who object to any file being hosted here may open an issue
+in this repository or contact the maintainer via GitHub (@ans-4175). Valid
+removal requests will be honoured promptly.
+
+Source and attribution:
+https://github.com/manjunath5496/Carl-Sagan-Books
