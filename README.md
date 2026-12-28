@@ -1,4 +1,4 @@
-# Carl Sagan Reader
+# Carl Sagan Library
 
 A plain-text reading edition of Carl Sagan's books and shorter writings: one Markdown file per chapter, plus compact PDFs with original covers for offline reading.
 
